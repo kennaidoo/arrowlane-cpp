@@ -127,4 +127,5 @@ docs/                decisions, feature matrix, agent docs
 
 ## License
 
-Apache 2.0. See `LICENSE`.
+Apache License 2.0. See `LICENSE` and `NOTICE`.
+Third-party attributions are in `THIRD_PARTY_NOTICES.md`.

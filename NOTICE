@@ -1,0 +1,24 @@
+arrowlane-cpp
+Copyright 2026 Kennedy Naidoo
+
+This product is licensed under the Apache License, Version 2.0.
+See LICENSE for the full license text.
+
+Third-party material
+--------------------
+
+crc32fast 1.5.3 (MIT OR Apache-2.0)
+  The PCLMULQDQ checksum in src/crc32_pclmul.cpp and the eight-stream variant in
+  src/crc32_vpclmul.cpp are ports of src/specialized/pclmulqdq.rs from the
+  crc32fast crate, version 1.5.3.
+  Upstream project: https://github.com/srijs/rust-crc32fast
+  Upstream license: MIT OR Apache-2.0
+  The algorithm follows the Intel white paper "Fast CRC Computation for Generic
+  Polynomials Using PCLMULQDQ Instruction" and zlib's implementation of it.
+
+zstd 1.5.7 (BSD 3-Clause)
+  tools/fetch-zstd.sh and tools/fetch-zstd.cmd download zstd 1.5.7, verify its
+  SHA-256, and place sources under vendor/ (not tracked in git).
+  Upstream project: https://github.com/facebook/zstd
+  Copyright (c) Meta Platforms, Inc. and affiliates. All rights reserved.
+  BSD 3-Clause license text is kept in THIRD_PARTY_NOTICES.md.
